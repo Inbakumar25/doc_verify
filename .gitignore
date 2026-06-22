@@ -1,0 +1,19 @@
+# Dependencies
+node_modules/
+**/node_modules/
+
+# Environment variables
+.env
+**/.env
+
+# Build outputs
+build/
+dist/
+**/build/
+**/dist/
+
+# Local database
+ganache_data/
+
+# System files
+.DS_Store
